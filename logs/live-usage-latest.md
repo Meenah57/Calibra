@@ -1,0 +1,273 @@
+# Calibra — Live Usage Log
+
+_Real calls to Bitget public REST API. Re-run with `python scripts/live_usage.py`._
+
+**Started**: 2026-06-25T14:19:19+00:00 UTC
+**Last entry**: 2026-06-25T14:20:36+00:00 UTC
+**Entries**: 55
+**Endpoints hit**: ['(response)', 'GET /api/v2/mix/market/candles?symbol=BTCUSDT&granularity=1H&limit=200', 'GET /api/v2/mix/market/candles?symbol=ETHUSDT&granularity=1H&limit=200', 'GET /api/v2/mix/market/candles?symbol=SOLUSDT&granularity=1H&limit=200', 'GET /api/v2/mix/market/funding-rate?symbol=BTCUSDT', 'GET /api/v2/mix/market/funding-rate?symbol=ETHUSDT', 'GET /api/v2/mix/market/funding-rate?symbol=SOLUSDT', 'GET /api/v2/mix/market/ticker?symbol=BTCUSDT', 'GET /api/v2/mix/market/ticker?symbol=ETHUSDT', 'GET /api/v2/mix/market/ticker?symbol=SOLUSDT']
+
+---
+
+
+### 2026-06-25T14:19 UTC
+
+- `14:19:19+00:00` ✅ **session.start** `BTCUSDT`
+  - note: starting full audit cycle
+- `14:19:19+00:00` ✅ **bitget.public.candles** `BTCUSDT` → `GET /api/v2/mix/market/candles?symbol=BTCUSDT&granularity=1H&limit=200`
+  - action: pulling 200 hourly candles for regime + backtest audit
+- `14:19:20+00:00` ✅ **bitget.public.candles.result** `BTCUSDT` → `(response)`
+  - n_candles: `200`
+  - first_close: `58936.6`
+  - last_close: `65507.2`
+- `14:19:20+00:00` ✅ **bitget.public.ticker** `BTCUSDT` → `GET /api/v2/mix/market/ticker?symbol=BTCUSDT`
+  - action: pulling 24h ticker for context
+- `14:19:20+00:00` ✅ **bitget.public.ticker.result** `BTCUSDT` → `(response)`
+  - last_price: `58918.0`
+  - mark_price: `58931.1`
+  - volume_24h: `5813213707.13951`
+  - open_interest: `33613.2972`
+- `14:19:20+00:00` ✅ **bitget.public.funding-rate** `BTCUSDT` → `GET /api/v2/mix/market/funding-rate?symbol=BTCUSDT`
+  - action: pulling current funding rate
+- `14:19:20+00:00` ✅ **bitget.public.funding-rate.result** `BTCUSDT` → `(response)`
+  - funding_rate: `-3e-06`
+- `14:19:20+00:00` ✅ **calibra.regime.detect** `BTCUSDT`
+  - module: calibra.regime.RegimeDetector
+  - action: classifying 168h (7d) window of hourly candles
+- `14:19:20+00:00` ✅ **calibra.regime.result** `BTCUSDT`
+  - module: calibra.regime.RegimeDetector
+  - regime: trending-up
+  - volatility_annualized: `0.545`
+  - trend_7d_pct: `5.81`
+  - n_candles: `168`
+- `14:19:21+00:00` ✅ **calibra.regime.full** `BTCUSDT`
+  - module: calibra.regime.RegimeDetector
+  - regime: trending_up
+  - confidence: `0.65`
+  - trend_pct: `5.7997430558030425`
+  - volatility_annualized: `0.5452870577972289`
+  - n_candles: `168`
+- `14:19:21+00:00` ✅ **calibra.backtest.walk-forward** `BTCUSDT`
+  - module: calibra.backtest_validator.BacktestValidator
+  - strategy: momentum_v1 (long if close > prev close, else short)
+  - action: 5-fold walk-forward on 200 candles
+- `14:19:21+00:00` ⚠️ **calibra.backtest.result** `BTCUSDT`
+  - module: calibra.backtest_validator.BacktestValidator
+  - avg_train_sharpe: `-5.121`
+  - avg_test_sharpe: `14.88`
+  - avg_decay_pct: `1897.67`
+  - flag: overfit
+  - edge_stable: `False`
+  - statistical_significance: `False`
+- `14:19:21+00:00` ✅ **session.end** `BTCUSDT`
+  - note: audit cycle complete
+- `14:19:23+00:00` ✅ **session.start** `ETHUSDT`
+  - note: starting full audit cycle
+- `14:19:23+00:00` ✅ **bitget.public.candles** `ETHUSDT` → `GET /api/v2/mix/market/candles?symbol=ETHUSDT&granularity=1H&limit=200`
+  - action: pulling 200 hourly candles for regime + backtest audit
+- `14:19:23+00:00` ✅ **bitget.public.candles.result** `ETHUSDT` → `(response)`
+  - n_candles: `200`
+  - first_close: `1551.01`
+  - last_close: `1784.33`
+- `14:19:23+00:00` ✅ **bitget.public.ticker** `ETHUSDT` → `GET /api/v2/mix/market/ticker?symbol=ETHUSDT`
+  - action: pulling 24h ticker for context
+- `14:19:23+00:00` ✅ **bitget.public.ticker.result** `ETHUSDT` → `(response)`
+  - last_price: `1551.56`
+  - mark_price: `1552.2`
+  - volume_24h: `3111058549.2843`
+  - open_interest: `735158.71`
+- `14:19:23+00:00` ✅ **bitget.public.funding-rate** `ETHUSDT` → `GET /api/v2/mix/market/funding-rate?symbol=ETHUSDT`
+  - action: pulling current funding rate
+- `14:19:23+00:00` ✅ **bitget.public.funding-rate.result** `ETHUSDT` → `(response)`
+  - funding_rate: `-3.8e-05`
+- `14:19:23+00:00` ✅ **calibra.regime.detect** `ETHUSDT`
+  - module: calibra.regime.RegimeDetector
+  - action: classifying 168h (7d) window of hourly candles
+- `14:19:23+00:00` ✅ **calibra.regime.result** `ETHUSDT`
+  - module: calibra.regime.RegimeDetector
+  - regime: trending-up
+  - volatility_annualized: `0.679`
+  - trend_7d_pct: `8.35`
+  - n_candles: `168`
+- `14:19:23+00:00` ✅ **calibra.regime.full** `ETHUSDT`
+  - module: calibra.regime.RegimeDetector
+  - regime: trending_up
+  - confidence: `0.65`
+  - trend_pct: `8.347028079062182`
+  - volatility_annualized: `0.6794259655472342`
+  - n_candles: `168`
+- `14:19:23+00:00` ✅ **calibra.backtest.walk-forward** `ETHUSDT`
+  - module: calibra.backtest_validator.BacktestValidator
+  - strategy: momentum_v1 (long if close > prev close, else short)
+  - action: 5-fold walk-forward on 200 candles
+- `14:19:23+00:00` ⚠️ **calibra.backtest.result** `ETHUSDT`
+  - module: calibra.backtest_validator.BacktestValidator
+  - avg_train_sharpe: `-7.198`
+  - avg_test_sharpe: `-2.007`
+  - avg_decay_pct: `0.0`
+  - flag: no-edge
+  - edge_stable: `False`
+  - statistical_significance: `False`
+- `14:19:23+00:00` ✅ **session.end** `ETHUSDT`
+  - note: audit cycle complete
+- `14:19:25+00:00` ✅ **session.start** `SOLUSDT`
+  - note: starting full audit cycle
+- `14:19:25+00:00` ✅ **bitget.public.candles** `SOLUSDT` → `GET /api/v2/mix/market/candles?symbol=SOLUSDT&granularity=1H&limit=200`
+  - action: pulling 200 hourly candles for regime + backtest audit
+- `14:19:26+00:00` ✅ **bitget.public.candles.result** `SOLUSDT` → `(response)`
+  - n_candles: `200`
+  - first_close: `65.279`
+  - last_close: `73.225`
+- `14:19:26+00:00` ✅ **bitget.public.ticker** `SOLUSDT` → `GET /api/v2/mix/market/ticker?symbol=SOLUSDT`
+  - action: pulling 24h ticker for context
+- `14:19:26+00:00` ✅ **bitget.public.ticker.result** `SOLUSDT` → `(response)`
+  - last_price: `65.287`
+  - mark_price: `65.293`
+  - volume_24h: `445026903.8675`
+  - open_interest: `4275424.6`
+- `14:19:26+00:00` ✅ **bitget.public.funding-rate** `SOLUSDT` → `GET /api/v2/mix/market/funding-rate?symbol=SOLUSDT`
+  - action: pulling current funding rate
+- `14:19:26+00:00` ✅ **bitget.public.funding-rate.result** `SOLUSDT` → `(response)`
+  - funding_rate: `-1.9e-05`
+- `14:19:26+00:00` ✅ **calibra.regime.detect** `SOLUSDT`
+  - module: calibra.regime.RegimeDetector
+  - action: classifying 168h (7d) window of hourly candles
+- `14:19:26+00:00` ✅ **calibra.regime.result** `SOLUSDT`
+  - module: calibra.regime.RegimeDetector
+  - regime: neutral
+  - volatility_annualized: `0.787`
+  - trend_7d_pct: `4.8`
+  - n_candles: `168`
+- `14:19:26+00:00` ✅ **calibra.regime.full** `SOLUSDT`
+  - module: calibra.regime.RegimeDetector
+  - regime: neutral
+  - confidence: `0.55`
+  - trend_pct: `4.829763108700317`
+  - volatility_annualized: `0.7868543282188303`
+  - n_candles: `168`
+- `14:19:26+00:00` ✅ **calibra.backtest.walk-forward** `SOLUSDT`
+  - module: calibra.backtest_validator.BacktestValidator
+  - strategy: momentum_v1 (long if close > prev close, else short)
+  - action: 5-fold walk-forward on 200 candles
+- `14:19:26+00:00` ⚠️ **calibra.backtest.result** `SOLUSDT`
+  - module: calibra.backtest_validator.BacktestValidator
+  - avg_train_sharpe: `-3.948`
+  - avg_test_sharpe: `-6.272`
+  - avg_decay_pct: `255.18`
+  - flag: no-edge
+  - edge_stable: `False`
+  - statistical_significance: `False`
+- `14:19:26+00:00` ✅ **session.end** `SOLUSDT`
+  - note: audit cycle complete
+- `14:19:28+00:00` ✅ **calibra.intent-log.init**
+  - module: calibra.intent_log.IntentLog
+  - action: initializing in-memory intent log
+- `14:19:28+00:00` ✅ **calibra.intent-log.record** `BTCUSDT`
+  - module: calibra.intent_log.IntentLog
+  - side: buy
+  - size_pct: `0.05`
+  - confidence: `0.62`
+  - intent_id: 24e8506b197a
+  - thesis: RSI oversold + funding neutral, regime chop
+- `14:19:28+00:00` ✅ **calibra.intent-log.record** `BTCUSDT`
+  - module: calibra.intent_log.IntentLog
+  - side: sell
+  - size_pct: `0.03`
+  - confidence: `0.55`
+  - intent_id: 9dfc021a2681
+  - thesis: Trend exhaustion signal at 7d high
+- `14:19:28+00:00` ✅ **calibra.intent-log.record** `BTCUSDT`
+  - module: calibra.intent_log.IntentLog
+  - side: buy
+  - size_pct: `0.1`
+  - confidence: `0.78`
+  - intent_id: fe1f006038ce
+  - thesis: Breakout above resistance, regime trending_up confirmed
+- `14:19:28+00:00` ✅ **calibra.intent-log.outcome**
+  - module: calibra.intent_log.IntentLog
+  - intent_id: 24e8506b197a
+  - pnl_pct: `1.8`
+  - thesis_was_correct: `True`
+- `14:19:28+00:00` ✅ **calibra.intent-log.coverage**
+  - module: calibra.intent_log.IntentLog
+  - total_intents: `3`
+  - total_outcomes: `1`
+  - outcome_coverage_pct: `33.333333333333336`
+- `14:19:28+00:00` ✅ **calibra.confidence.audit**
+  - module: calibra.confidence_calibrator.ConfidenceCalibrator
+  - input: evidence/sample_input.csv
+  - action: loading 200 trades with seed=42 (deterministic, pre-shipped)
+- `14:19:28+00:00` ✅ **calibra.confidence.result**
+  - module: calibra.confidence_calibrator.ConfidenceCalibrator
+  - n_trades: `0`
+  - n_wins: `0`
+  - brier_score: `0.0`
+  - mean_stated_confidence: `0.0`
+  - actual_win_rate: `0.0`
+  - overall_calibration_error: `0.0`
+  - verdict: no-data
+  - statistical_significance: `False`
+  - p_value: `null`
+- `14:19:28+00:00` ✅ **session.poll**
+  - poll: `1`
+  - action: re-checking regime across all symbols
+- `14:19:29+00:00` ✅ **calibra.regime.poll** `BTCUSDT`
+  - regime: trending-up
+  - volatility_annualized: `0.545`
+  - trend_7d_pct: `5.79`
+- `14:19:30+00:00` ✅ **calibra.regime.poll** `ETHUSDT`
+  - regime: trending-up
+  - volatility_annualized: `0.68`
+  - trend_7d_pct: `8.24`
+- `14:19:31+00:00` ✅ **calibra.regime.poll** `SOLUSDT`
+  - regime: neutral
+  - volatility_annualized: `0.788`
+  - trend_7d_pct: `4.69`
+
+### 2026-06-25T14:20 UTC
+
+- `14:20:02+00:00` ✅ **session.poll**
+  - poll: `2`
+  - action: re-checking regime across all symbols
+- `14:20:02+00:00` ✅ **calibra.regime.poll** `BTCUSDT`
+  - regime: trending-up
+  - volatility_annualized: `0.55`
+  - trend_7d_pct: `5.42`
+- `14:20:03+00:00` ✅ **calibra.regime.poll** `ETHUSDT`
+  - regime: trending-up
+  - volatility_annualized: `0.684`
+  - trend_7d_pct: `7.8`
+- `14:20:05+00:00` ✅ **calibra.regime.poll** `SOLUSDT`
+  - regime: neutral
+  - volatility_annualized: `0.798`
+  - trend_7d_pct: `4.0`
+
+---
+
+## Summary
+
+- Total entries: **55**
+- `calibra.regime.poll`: 6
+- `session.start`: 3
+- `bitget.public.candles`: 3
+- `bitget.public.candles.result`: 3
+- `bitget.public.ticker`: 3
+- `bitget.public.ticker.result`: 3
+- `bitget.public.funding-rate`: 3
+- `bitget.public.funding-rate.result`: 3
+- `calibra.regime.detect`: 3
+- `calibra.regime.result`: 3
+- `calibra.regime.full`: 3
+- `calibra.backtest.walk-forward`: 3
+- `calibra.backtest.result`: 3
+- `session.end`: 3
+- `calibra.intent-log.record`: 3
+- `session.poll`: 2
+- `calibra.intent-log.init`: 1
+- `calibra.intent-log.outcome`: 1
+- `calibra.intent-log.coverage`: 1
+- `calibra.confidence.audit`: 1
+- `calibra.confidence.result`: 1
+
+All audit calls reproducible via `python scripts/demo.py`.
+All sample-input audits reproducible via `calibra audit evidence/sample_input.csv`.

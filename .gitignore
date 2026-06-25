@@ -34,3 +34,7 @@ Thumbs.db
 calibra.db
 *.db
 !evidence/*.db
+
+# Logs
+logs/live-usage-archive-*.md
+!logs/live-usage-latest.md

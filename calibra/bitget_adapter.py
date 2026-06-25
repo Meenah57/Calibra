@@ -77,7 +77,7 @@ class BitgetPublicClient:
         product_type: str = "USDT-FUTURES",
     ) -> Dict[str, Any]:
         """Fetch current funding rate for a symbol."""
-        path = "/api/v2/mix/market/funding-rate"
+        path = "/api/v2/mix/market/current-fund-rate"
         params = {"symbol": symbol, "productType": product_type}
         rows = self._get(path, params)
         if not rows:
@@ -87,6 +87,7 @@ class BitgetPublicClient:
             "symbol": r.get("symbol"),
             "funding_rate": float(r.get("fundingRate", 0)),
             "next_settle_time": int(r.get("nextUpdate", 0)),
+            "funding_interval_h": int(r.get("fundingRateInterval", 8)),
         }
 
     def get_ticker(
