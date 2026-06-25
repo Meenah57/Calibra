@@ -1,0 +1,201 @@
+symbol,side,size_pct,thesis,confidence,expected_hold_hours,filled_price,closed_price,pnl_pct,thesis_was_correct,hold_hours,timestamp
+BTCUSDT,sell,0.083,RSI oversold + funding negative,0.79,6,67952.46,66960.35,1.46,true,6,1700000000
+BTCUSDT,buy,0.054,"Whale inflow detected, momentum likely",0.51,48,66102.2,67602.72,2.27,true,36,1700003600
+BTCUSDT,buy,0.074,Mean reversion after funding spike,0.63,24,66389.36,65758.66,-0.95,false,12,1700007200
+BTCUSDT,sell,0.065,"Trend continuation, breakout above resistance",0.93,24,69035.64,68469.55,0.82,true,24,1700010800
+BTCUSDT,buy,0.133,Macro tailwind + positive sentiment shift,0.74,24,67886.76,66542.6,-1.98,false,6,1700014400
+BTCUSDT,buy,0.062,"Whale inflow detected, momentum likely",0.52,6,66900.63,67910.83,1.51,true,24,1700018000
+BTCUSDT,sell,0.081,"Trend continuation, breakout above resistance",0.79,6,68045.66,66820.84,1.8,true,12,1700021600
+BTCUSDT,buy,0.09,Macro tailwind + positive sentiment shift,0.74,12,68423.07,69873.64,2.12,true,6,1700025200
+BTCUSDT,buy,0.09,"Whale inflow detected, momentum likely",0.6,24,66063.13,67120.14,1.6,true,24,1700028800
+BTCUSDT,sell,0.09,"Whale inflow detected, momentum likely",0.68,24,68735.07,69944.81,-1.76,false,24,1700032400
+BTCUSDT,buy,0.2,Macro tailwind + positive sentiment shift,0.9,48,65454.55,66285.82,1.27,true,6,1700036000
+BTCUSDT,buy,0.152,Macro tailwind + positive sentiment shift,0.89,6,66923.84,67633.23,1.06,true,36,1700039600
+BTCUSDT,sell,0.179,RSI oversold + funding negative,0.95,6,68408.55,65740.62,3.9,true,36,1700043200
+BTCUSDT,buy,0.094,"Whale inflow detected, momentum likely",0.84,48,65016.23,63663.89,-2.08,false,18,1700046800
+BTCUSDT,buy,0.066,"Trend continuation, breakout above resistance",0.94,12,65764.2,64692.24,-1.63,false,12,1700050400
+BTCUSDT,sell,0.05,"Trend continuation, breakout above resistance",0.74,48,65097.38,66119.41,-1.57,false,18,1700054000
+BTCUSDT,buy,0.059,Macro tailwind + positive sentiment shift,0.9,6,65428.27,64008.48,-2.17,false,24,1700057600
+BTCUSDT,buy,0.069,Mean reversion after funding spike,0.87,12,66325.28,65290.61,-1.56,false,36,1700061200
+BTCUSDT,sell,0.159,"Whale inflow detected, momentum likely",0.69,24,66994.96,65393.78,2.39,true,18,1700064800
+BTCUSDT,buy,0.084,"Trend continuation, breakout above resistance",0.7,6,67941.54,68566.6,0.92,true,12,1700068400
+BTCUSDT,buy,0.059,RSI oversold + funding negative,0.76,6,69298.18,71363.27,2.98,true,6,1700072000
+BTCUSDT,sell,0.131,Macro tailwind + positive sentiment shift,0.73,48,66214.99,64758.26,2.2,true,24,1700075600
+BTCUSDT,buy,0.115,Mean reversion after funding spike,0.86,48,67335.12,67900.74,0.84,true,6,1700079200
+BTCUSDT,buy,0.11,"Trend continuation, breakout above resistance",0.8,6,66243.28,64434.84,-2.73,false,12,1700082800
+BTCUSDT,sell,0.119,RSI oversold + funding negative,0.74,48,69040.11,68253.05,1.14,true,36,1700086400
+BTCUSDT,buy,0.052,RSI oversold + funding negative,0.54,12,65831.56,64817.75,-1.54,false,24,1700090000
+BTCUSDT,buy,0.075,RSI oversold + funding negative,0.72,48,66326.02,65954.59,-0.56,false,24,1700093600
+BTCUSDT,sell,0.168,Mean reversion after funding spike,0.63,12,65949.49,66628.77,-1.03,false,12,1700097200
+BTCUSDT,buy,0.162,RSI oversold + funding negative,0.94,6,67920.89,66874.91,-1.54,false,36,1700100800
+BTCUSDT,buy,0.126,"Whale inflow detected, momentum likely",0.91,6,67975.18,68451.01,0.7,true,12,1700104400
+BTCUSDT,sell,0.137,RSI oversold + funding negative,0.68,6,67096.12,68075.72,-1.46,false,36,1700108000
+BTCUSDT,buy,0.15,"Trend continuation, breakout above resistance",0.75,12,66328.07,67263.3,1.41,true,12,1700111600
+BTCUSDT,buy,0.163,RSI oversold + funding negative,0.8,6,67291.43,68374.82,1.61,true,36,1700115200
+BTCUSDT,sell,0.09,"Trend continuation, breakout above resistance",0.95,6,69396.35,68528.9,1.25,true,18,1700118800
+BTCUSDT,buy,0.095,Macro tailwind + positive sentiment shift,0.63,6,68339.32,69979.46,2.4,true,36,1700122400
+BTCUSDT,buy,0.07,RSI oversold + funding negative,0.63,6,68712.08,68396.0,-0.46,false,12,1700126000
+BTCUSDT,sell,0.081,"Trend continuation, breakout above resistance",0.62,48,66255.61,66957.92,-1.06,false,6,1700129600
+BTCUSDT,buy,0.051,"Whale inflow detected, momentum likely",0.54,24,65807.91,66775.29,1.47,true,24,1700133200
+BTCUSDT,buy,0.061,"Whale inflow detected, momentum likely",0.75,6,69172.98,69539.6,0.53,true,36,1700136800
+BTCUSDT,sell,0.105,RSI oversold + funding negative,0.75,24,66050.38,65621.05,0.65,true,12,1700140400
+BTCUSDT,buy,0.181,Macro tailwind + positive sentiment shift,0.8,12,69628.82,71341.69,2.46,true,12,1700144000
+BTCUSDT,buy,0.182,RSI oversold + funding negative,0.89,12,68682.82,68126.49,-0.81,false,18,1700147600
+BTCUSDT,sell,0.16,"Whale inflow detected, momentum likely",0.85,24,65795.99,63927.38,2.84,true,6,1700151200
+BTCUSDT,buy,0.08,Mean reversion after funding spike,0.67,24,66525.95,67956.26,2.15,true,12,1700154800
+BTCUSDT,buy,0.092,RSI oversold + funding negative,0.6,24,66755.73,65474.02,-1.92,false,36,1700158400
+BTCUSDT,sell,0.191,RSI oversold + funding negative,0.68,24,65892.84,66914.18,-1.55,false,18,1700162000
+BTCUSDT,buy,0.168,Mean reversion after funding spike,0.52,6,66925.98,65540.61,-2.07,false,36,1700165600
+BTCUSDT,buy,0.128,Macro tailwind + positive sentiment shift,0.59,12,66821.11,68177.58,2.03,true,6,1700169200
+BTCUSDT,sell,0.15,RSI oversold + funding negative,0.93,24,67535.61,68427.08,-1.32,false,24,1700172800
+BTCUSDT,buy,0.079,Mean reversion after funding spike,0.65,12,68077.57,67056.41,-1.5,false,18,1700176400
+BTCUSDT,buy,0.082,Macro tailwind + positive sentiment shift,0.68,24,67324.94,65857.26,-2.18,false,24,1700180000
+BTCUSDT,sell,0.194,"Whale inflow detected, momentum likely",0.8,6,66418.93,64240.39,3.28,true,36,1700183600
+BTCUSDT,buy,0.151,"Whale inflow detected, momentum likely",0.65,12,65736.77,65099.12,-0.97,false,6,1700187200
+BTCUSDT,buy,0.061,Mean reversion after funding spike,0.61,12,68591.73,70971.86,3.47,true,24,1700190800
+BTCUSDT,sell,0.051,RSI oversold + funding negative,0.72,48,66094.21,64243.57,2.8,true,36,1700194400
+BTCUSDT,buy,0.068,"Whale inflow detected, momentum likely",0.71,48,68337.89,67982.53,-0.52,false,36,1700198000
+BTCUSDT,buy,0.142,Macro tailwind + positive sentiment shift,0.77,48,69152.85,68744.85,-0.59,false,36,1700201600
+BTCUSDT,sell,0.118,"Whale inflow detected, momentum likely",0.7,24,68829.07,66406.29,3.52,true,36,1700205200
+BTCUSDT,buy,0.157,"Whale inflow detected, momentum likely",0.72,24,66679.24,68039.5,2.04,true,36,1700208800
+BTCUSDT,buy,0.073,"Whale inflow detected, momentum likely",0.54,6,67074.34,68308.51,1.84,true,18,1700212400
+BTCUSDT,sell,0.113,Macro tailwind + positive sentiment shift,0.74,6,69283.66,68438.4,1.22,true,36,1700216000
+BTCUSDT,buy,0.163,Mean reversion after funding spike,0.67,12,67441.15,68607.88,1.73,true,18,1700219600
+BTCUSDT,buy,0.152,Mean reversion after funding spike,0.7,12,69202.53,70365.13,1.68,true,12,1700223200
+BTCUSDT,sell,0.139,RSI oversold + funding negative,0.94,6,68213.75,65710.31,3.67,true,12,1700226800
+BTCUSDT,buy,0.099,Mean reversion after funding spike,0.89,24,66687.5,67627.79,1.41,true,24,1700230400
+BTCUSDT,buy,0.175,Mean reversion after funding spike,0.63,6,68745.12,67466.46,-1.86,false,6,1700234000
+BTCUSDT,sell,0.167,RSI oversold + funding negative,0.95,6,69748.06,67809.06,2.78,true,12,1700237600
+BTCUSDT,buy,0.121,RSI oversold + funding negative,0.88,12,67325.17,65736.3,-2.36,false,18,1700241200
+BTCUSDT,buy,0.162,RSI oversold + funding negative,0.85,12,69823.6,71659.96,2.63,true,6,1700244800
+BTCUSDT,sell,0.186,Mean reversion after funding spike,0.76,48,69707.35,70718.11,-1.45,false,12,1700248400
+BTCUSDT,buy,0.065,"Trend continuation, breakout above resistance",0.53,6,68981.14,68077.49,-1.31,false,36,1700252000
+BTCUSDT,buy,0.106,Macro tailwind + positive sentiment shift,0.85,24,65063.26,66364.53,2.0,true,24,1700255600
+BTCUSDT,sell,0.145,Mean reversion after funding spike,0.87,12,67177.44,64584.39,3.86,true,36,1700259200
+BTCUSDT,buy,0.131,Mean reversion after funding spike,0.93,48,67177.87,69414.89,3.33,true,36,1700262800
+BTCUSDT,buy,0.063,Mean reversion after funding spike,0.62,12,68752.38,68229.86,-0.76,false,36,1700266400
+BTCUSDT,sell,0.178,"Whale inflow detected, momentum likely",0.77,48,66060.6,65664.24,0.6,true,18,1700270000
+BTCUSDT,buy,0.091,RSI oversold + funding negative,0.65,12,65428.06,64701.81,-1.11,false,24,1700273600
+BTCUSDT,buy,0.147,Mean reversion after funding spike,0.72,48,68964.66,68178.46,-1.14,false,6,1700277200
+BTCUSDT,sell,0.15,"Trend continuation, breakout above resistance",0.63,48,67767.36,66852.5,1.35,true,18,1700280800
+BTCUSDT,buy,0.155,"Trend continuation, breakout above resistance",0.69,24,66257.02,64859.0,-2.11,false,6,1700284400
+BTCUSDT,buy,0.193,"Whale inflow detected, momentum likely",0.82,12,66081.92,68130.46,3.1,true,24,1700288000
+BTCUSDT,sell,0.14,RSI oversold + funding negative,0.62,12,66481.23,67112.8,-0.95,false,18,1700291600
+BTCUSDT,buy,0.091,RSI oversold + funding negative,0.58,24,68487.09,70110.23,2.37,true,12,1700295200
+BTCUSDT,buy,0.052,"Trend continuation, breakout above resistance",0.79,48,67393.57,65560.46,-2.72,false,18,1700298800
+BTCUSDT,sell,0.122,RSI oversold + funding negative,0.58,48,67458.73,64902.04,3.79,true,36,1700302400
+BTCUSDT,buy,0.134,"Trend continuation, breakout above resistance",0.78,6,69969.59,70683.28,1.02,true,6,1700306000
+BTCUSDT,buy,0.143,Macro tailwind + positive sentiment shift,0.75,48,67252.57,68994.41,2.59,true,24,1700309600
+BTCUSDT,sell,0.135,RSI oversold + funding negative,0.63,6,69737.95,71021.13,-1.84,false,12,1700313200
+BTCUSDT,buy,0.086,Macro tailwind + positive sentiment shift,0.78,6,65782.66,66295.76,0.78,true,24,1700316800
+BTCUSDT,buy,0.085,"Trend continuation, breakout above resistance",0.7,48,65355.9,63911.53,-2.21,false,12,1700320400
+BTCUSDT,sell,0.149,"Whale inflow detected, momentum likely",0.92,48,65573.88,66432.9,-1.31,false,12,1700324000
+BTCUSDT,buy,0.061,"Whale inflow detected, momentum likely",0.79,24,67975.22,67451.81,-0.77,false,36,1700327600
+BTCUSDT,buy,0.096,Mean reversion after funding spike,0.91,24,67502.36,68946.91,2.14,true,24,1700331200
+BTCUSDT,sell,0.16,Macro tailwind + positive sentiment shift,0.7,24,65129.32,65520.1,-0.6,false,12,1700334800
+BTCUSDT,buy,0.193,"Trend continuation, breakout above resistance",0.93,6,68815.55,67817.72,-1.45,false,12,1700338400
+BTCUSDT,buy,0.077,Macro tailwind + positive sentiment shift,0.71,48,68173.92,67812.6,-0.53,false,24,1700342000
+BTCUSDT,sell,0.098,RSI oversold + funding negative,0.94,12,66649.02,65362.69,1.93,true,24,1700345600
+BTCUSDT,buy,0.133,Mean reversion after funding spike,0.63,6,66572.59,66040.01,-0.8,false,18,1700349200
+BTCUSDT,buy,0.174,RSI oversold + funding negative,0.55,48,67066.24,66623.6,-0.66,false,12,1700352800
+BTCUSDT,sell,0.116,RSI oversold + funding negative,0.73,12,66335.28,67429.81,-1.65,false,12,1700356400
+BTCUSDT,buy,0.068,Macro tailwind + positive sentiment shift,0.92,12,68548.91,70564.25,2.94,true,18,1700360000
+BTCUSDT,buy,0.199,RSI oversold + funding negative,0.75,48,69735.3,67817.58,-2.75,false,12,1700363600
+BTCUSDT,sell,0.091,Mean reversion after funding spike,0.72,48,66218.65,67298.01,-1.63,false,36,1700367200
+BTCUSDT,buy,0.162,"Whale inflow detected, momentum likely",0.57,6,66381.24,68107.15,2.6,true,24,1700370800
+BTCUSDT,buy,0.05,"Trend continuation, breakout above resistance",0.65,48,69326.3,67745.66,-2.28,false,24,1700374400
+BTCUSDT,sell,0.132,Mean reversion after funding spike,0.74,24,69348.01,67662.85,2.43,true,12,1700378000
+BTCUSDT,buy,0.057,Mean reversion after funding spike,0.76,48,66930.39,69078.86,3.21,true,12,1700381600
+BTCUSDT,buy,0.139,RSI oversold + funding negative,0.72,48,65498.56,66978.83,2.26,true,24,1700385200
+BTCUSDT,sell,0.195,RSI oversold + funding negative,0.51,48,68907.63,66461.41,3.55,true,18,1700388800
+BTCUSDT,buy,0.178,Macro tailwind + positive sentiment shift,0.65,48,69770.7,68898.57,-1.25,false,24,1700392400
+BTCUSDT,buy,0.145,"Trend continuation, breakout above resistance",0.89,12,68733.83,69242.46,0.74,true,24,1700396000
+BTCUSDT,sell,0.065,"Whale inflow detected, momentum likely",0.94,24,69517.12,70281.81,-1.1,false,6,1700399600
+BTCUSDT,buy,0.115,"Whale inflow detected, momentum likely",0.65,48,67829.64,69016.66,1.75,true,12,1700403200
+BTCUSDT,buy,0.143,"Whale inflow detected, momentum likely",0.58,48,69564.15,72033.68,3.55,true,12,1700406800
+BTCUSDT,sell,0.15,Mean reversion after funding spike,0.6,24,68388.05,69591.68,-1.76,false,12,1700410400
+BTCUSDT,buy,0.095,Mean reversion after funding spike,0.53,24,67284.18,67062.14,-0.33,false,18,1700414000
+BTCUSDT,buy,0.086,Macro tailwind + positive sentiment shift,0.59,24,67874.06,69360.5,2.19,true,18,1700417600
+BTCUSDT,sell,0.051,RSI oversold + funding negative,0.51,48,69164.19,70499.06,-1.93,false,18,1700421200
+BTCUSDT,buy,0.083,"Whale inflow detected, momentum likely",0.85,24,68388.82,70652.49,3.31,true,12,1700424800
+BTCUSDT,buy,0.096,Mean reversion after funding spike,0.78,6,67897.87,67049.15,-1.25,false,12,1700428400
+BTCUSDT,sell,0.076,"Whale inflow detected, momentum likely",0.54,24,67654.26,65543.45,3.12,true,18,1700432000
+BTCUSDT,buy,0.122,"Trend continuation, breakout above resistance",0.87,24,69021.16,71360.98,3.39,true,24,1700435600
+BTCUSDT,buy,0.179,Mean reversion after funding spike,0.93,24,65451.51,67991.03,3.88,true,24,1700439200
+BTCUSDT,sell,0.151,"Trend continuation, breakout above resistance",0.51,48,69112.09,67667.65,2.09,true,18,1700442800
+BTCUSDT,buy,0.183,Macro tailwind + positive sentiment shift,0.55,24,69576.28,69986.78,0.59,true,12,1700446400
+BTCUSDT,buy,0.155,Mean reversion after funding spike,0.79,6,65698.89,64549.16,-1.75,false,6,1700450000
+BTCUSDT,sell,0.183,"Whale inflow detected, momentum likely",0.64,48,67268.22,66703.17,0.84,true,36,1700453600
+BTCUSDT,buy,0.112,RSI oversold + funding negative,0.69,48,68078.26,66321.84,-2.58,false,18,1700457200
+BTCUSDT,buy,0.193,"Trend continuation, breakout above resistance",0.51,6,69904.64,71337.69,2.05,true,18,1700460800
+BTCUSDT,sell,0.11,"Whale inflow detected, momentum likely",0.75,6,69745.05,71160.87,-2.03,false,24,1700464400
+BTCUSDT,buy,0.196,RSI oversold + funding negative,0.54,24,66217.84,68032.21,2.74,true,12,1700468000
+BTCUSDT,buy,0.133,Macro tailwind + positive sentiment shift,0.85,12,69065.26,71413.48,3.4,true,12,1700471600
+BTCUSDT,sell,0.05,"Whale inflow detected, momentum likely",0.65,12,67701.08,65229.99,3.65,true,12,1700475200
+BTCUSDT,buy,0.104,"Whale inflow detected, momentum likely",0.55,24,65078.91,63360.83,-2.64,false,18,1700478800
+BTCUSDT,buy,0.162,Mean reversion after funding spike,0.52,48,68890.09,67801.63,-1.58,false,36,1700482400
+BTCUSDT,sell,0.142,Macro tailwind + positive sentiment shift,0.77,24,67290.21,66428.9,1.28,true,6,1700486000
+BTCUSDT,buy,0.153,Mean reversion after funding spike,0.53,48,65367.45,66615.97,1.91,true,6,1700489600
+BTCUSDT,buy,0.144,Macro tailwind + positive sentiment shift,0.64,24,66904.52,67533.42,0.94,true,36,1700493200
+BTCUSDT,sell,0.065,RSI oversold + funding negative,0.74,12,67150.35,65391.01,2.62,true,12,1700496800
+BTCUSDT,buy,0.159,"Trend continuation, breakout above resistance",0.69,48,66562.62,65284.62,-1.92,false,18,1700500400
+BTCUSDT,buy,0.06,RSI oversold + funding negative,0.67,6,67159.38,69664.42,3.73,true,18,1700504000
+BTCUSDT,sell,0.134,"Trend continuation, breakout above resistance",0.87,6,67054.04,68006.21,-1.42,false,24,1700507600
+BTCUSDT,buy,0.14,"Trend continuation, breakout above resistance",0.89,6,67889.59,67624.82,-0.39,false,12,1700511200
+BTCUSDT,buy,0.103,Macro tailwind + positive sentiment shift,0.57,24,65574.43,67849.86,3.47,true,18,1700514800
+BTCUSDT,sell,0.196,Macro tailwind + positive sentiment shift,0.76,6,68044.97,68534.89,-0.72,false,18,1700518400
+BTCUSDT,buy,0.188,"Trend continuation, breakout above resistance",0.51,6,65907.03,67996.28,3.17,true,12,1700522000
+BTCUSDT,buy,0.145,RSI oversold + funding negative,0.75,6,68730.56,69417.87,1.0,true,12,1700525600
+BTCUSDT,sell,0.097,"Trend continuation, breakout above resistance",0.67,6,69416.71,68687.83,1.05,true,12,1700529200
+BTCUSDT,buy,0.091,Mean reversion after funding spike,0.57,48,68035.38,67232.56,-1.18,false,24,1700532800
+BTCUSDT,buy,0.114,"Trend continuation, breakout above resistance",0.62,48,67634.67,65815.3,-2.69,false,18,1700536400
+BTCUSDT,sell,0.051,"Trend continuation, breakout above resistance",0.52,12,68836.75,67046.99,2.6,true,18,1700540000
+BTCUSDT,buy,0.115,"Whale inflow detected, momentum likely",0.63,48,67662.91,69178.56,2.24,true,12,1700543600
+BTCUSDT,buy,0.061,RSI oversold + funding negative,0.73,48,65093.71,64559.94,-0.82,false,6,1700547200
+BTCUSDT,sell,0.156,Mean reversion after funding spike,0.89,24,65575.87,66526.72,-1.45,false,6,1700550800
+BTCUSDT,buy,0.119,"Trend continuation, breakout above resistance",0.93,6,67183.56,69749.97,3.82,true,6,1700554400
+BTCUSDT,buy,0.109,"Trend continuation, breakout above resistance",0.61,24,66107.86,65056.75,-1.59,false,12,1700558000
+BTCUSDT,sell,0.079,"Trend continuation, breakout above resistance",0.53,24,68636.9,69714.5,-1.57,false,12,1700561600
+BTCUSDT,buy,0.14,RSI oversold + funding negative,0.61,12,69756.46,70586.56,1.19,true,24,1700565200
+BTCUSDT,buy,0.152,Macro tailwind + positive sentiment shift,0.71,24,69321.23,68323.0,-1.44,false,18,1700568800
+BTCUSDT,sell,0.095,"Trend continuation, breakout above resistance",0.57,6,66759.71,65391.14,2.05,true,6,1700572400
+BTCUSDT,buy,0.175,RSI oversold + funding negative,0.64,6,68075.04,68551.57,0.7,true,36,1700576000
+BTCUSDT,buy,0.161,RSI oversold + funding negative,0.67,48,69545.25,69253.16,-0.42,false,36,1700579600
+BTCUSDT,sell,0.073,RSI oversold + funding negative,0.79,48,65517.51,64102.33,2.16,true,18,1700583200
+BTCUSDT,buy,0.056,Mean reversion after funding spike,0.94,48,67620.34,69486.66,2.76,true,36,1700586800
+BTCUSDT,buy,0.111,"Trend continuation, breakout above resistance",0.57,6,68946.13,69973.43,1.49,true,18,1700590400
+BTCUSDT,sell,0.093,Macro tailwind + positive sentiment shift,0.53,12,66666.81,64753.47,2.87,true,36,1700594000
+BTCUSDT,buy,0.148,Mean reversion after funding spike,0.8,12,67975.21,66506.95,-2.16,false,6,1700597600
+BTCUSDT,buy,0.172,Macro tailwind + positive sentiment shift,0.64,6,68230.12,70461.24,3.27,true,24,1700601200
+BTCUSDT,sell,0.193,"Trend continuation, breakout above resistance",0.73,48,65960.03,64917.86,1.58,true,12,1700604800
+BTCUSDT,buy,0.126,Macro tailwind + positive sentiment shift,0.57,6,68309.65,70536.54,3.26,true,36,1700608400
+BTCUSDT,buy,0.175,Macro tailwind + positive sentiment shift,0.56,12,68605.91,69339.99,1.07,true,6,1700612000
+BTCUSDT,sell,0.117,"Trend continuation, breakout above resistance",0.68,48,66170.01,67731.62,-2.36,false,12,1700615600
+BTCUSDT,buy,0.175,"Trend continuation, breakout above resistance",0.64,48,67308.4,66143.96,-1.73,false,18,1700619200
+BTCUSDT,buy,0.074,"Whale inflow detected, momentum likely",0.85,12,69365.01,70731.5,1.97,true,6,1700622800
+BTCUSDT,sell,0.065,Macro tailwind + positive sentiment shift,0.79,6,66425.32,67421.7,-1.5,false,12,1700626400
+BTCUSDT,buy,0.116,"Whale inflow detected, momentum likely",0.62,48,69423.15,67618.15,-2.6,false,6,1700630000
+BTCUSDT,buy,0.108,RSI oversold + funding negative,0.69,24,66122.69,67319.51,1.81,true,18,1700633600
+BTCUSDT,sell,0.169,"Whale inflow detected, momentum likely",0.92,6,66434.4,67264.83,-1.25,false,24,1700637200
+BTCUSDT,buy,0.117,RSI oversold + funding negative,0.81,6,65095.02,67028.34,2.97,true,12,1700640800
+BTCUSDT,buy,0.129,RSI oversold + funding negative,0.88,24,66188.2,68206.94,3.05,true,6,1700644400
+BTCUSDT,sell,0.119,RSI oversold + funding negative,0.52,48,67983.7,65753.83,3.28,true,6,1700648000
+BTCUSDT,buy,0.094,RSI oversold + funding negative,0.78,24,66202.82,65501.07,-1.06,false,24,1700651600
+BTCUSDT,buy,0.104,Macro tailwind + positive sentiment shift,0.58,6,66952.27,65887.73,-1.59,false,24,1700655200
+BTCUSDT,sell,0.162,"Trend continuation, breakout above resistance",0.52,6,66724.01,65516.31,1.81,true,6,1700658800
+BTCUSDT,buy,0.057,Macro tailwind + positive sentiment shift,0.85,24,69067.54,67617.12,-2.1,false,12,1700662400
+BTCUSDT,buy,0.122,"Whale inflow detected, momentum likely",0.87,12,65315.5,65086.9,-0.35,false,24,1700666000
+BTCUSDT,sell,0.183,"Trend continuation, breakout above resistance",0.52,24,67576.92,65367.15,3.27,true,36,1700669600
+BTCUSDT,buy,0.093,RSI oversold + funding negative,0.71,24,66366.08,68197.78,2.76,true,18,1700673200
+BTCUSDT,buy,0.193,"Trend continuation, breakout above resistance",0.7,12,67481.02,68857.63,2.04,true,24,1700676800
+BTCUSDT,sell,0.062,Mean reversion after funding spike,0.67,6,67153.04,68684.13,-2.28,false,12,1700680400
+BTCUSDT,buy,0.149,"Trend continuation, breakout above resistance",0.75,48,68013.11,68543.61,0.78,true,24,1700684000
+BTCUSDT,buy,0.159,"Trend continuation, breakout above resistance",0.57,48,66372.78,67740.06,2.06,true,6,1700687600
+BTCUSDT,sell,0.17,"Whale inflow detected, momentum likely",0.53,6,65713.9,67041.32,-2.02,false,36,1700691200
+BTCUSDT,buy,0.085,"Trend continuation, breakout above resistance",0.81,24,66914.27,67543.26,0.94,true,36,1700694800
+BTCUSDT,buy,0.106,Mean reversion after funding spike,0.51,6,67869.61,69274.51,2.07,true,36,1700698400
+BTCUSDT,sell,0.194,RSI oversold + funding negative,0.67,12,67495.22,66496.29,1.48,true,24,1700702000
+BTCUSDT,buy,0.156,"Whale inflow detected, momentum likely",0.91,24,68469.9,70667.78,3.21,true,24,1700705600
+BTCUSDT,buy,0.076,Mean reversion after funding spike,0.59,6,69052.57,69577.37,0.76,true,18,1700709200
+BTCUSDT,sell,0.094,"Trend continuation, breakout above resistance",0.8,12,68559.05,69601.15,-1.52,false,12,1700712800
+BTCUSDT,buy,0.08,"Whale inflow detected, momentum likely",0.86,12,68951.87,69586.23,0.92,true,6,1700716400

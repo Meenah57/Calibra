@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibra — Integrity Layer for AI Trading Agents</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body { font-family: ui-sans-serif, system-ui, sans-serif; background: #0a0a0a; color: #f5f5f5; }
+  .grid-bg { background-image: linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px); background-size: 32px 32px; }
+  .card { background: #141414; border: 1px solid #262626; border-radius: 12px; }
+  .accent { color: #fbbf24; }
+  .accent-bg { background: #fbbf24; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+  pre { white-space: pre-wrap; word-break: break-word; }
+  .bucket { transition: opacity .2s; }
+  .bucket:hover { opacity: .85; }
+</style>
+</head>
+<body class="grid-bg min-h-screen">
+
+<header class="border-b border-neutral-800">
+  <div class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-lg accent-bg flex items-center justify-center text-black font-bold text-lg">⚖</div>
+      <div>
+        <div class="text-xl font-bold tracking-tight">Calibra</div>
+        <div class="text-xs text-neutral-400">Integrity layer for AI trading agents</div>
+      </div>
+    </div>
+    <div class="flex gap-3 text-xs">
+      <a href="https://github.com/Meenah57/Calibra" class="px-3 py-2 rounded-md border border-neutral-700 hover:border-neutral-500">GitHub</a>
+      <a href="#install" class="px-3 py-2 rounded-md border border-neutral-700 hover:border-neutral-500">Install</a>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-6 py-12">
+
+  <!-- Hero -->
+  <section class="text-center mb-16">
+    <div class="inline-block px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono mb-6">
+      Bitget AI Base Camp Hackathon · Track 2 · Trading Infra
+    </div>
+    <h1 class="text-5xl md:text-6xl font-bold tracking-tight mb-6 leading-tight">
+      Your AI trading agent<br>
+      <span class="accent">is lying to itself.</span>
+    </h1>
+    <p class="text-neutral-400 text-lg max-w-2xl mx-auto mb-8">
+      It says "80% confident" — actual hit rate: 57%. It backtests Sharpe 2.8 — live delivers 0.4. It can't explain its own trades three weeks later. Calibra audits all three.
+    </p>
+    <div class="flex flex-wrap gap-3 justify-center">
+      <code class="mono text-sm bg-neutral-900 border border-neutral-700 rounded-md px-4 py-2">pip install git+https://github.com/Meenah57/Calibra.git</code>
+    </div>
+  </section>
+
+  <!-- Three modules -->
+  <section class="grid md:grid-cols-3 gap-6 mb-16">
+    <div class="card p-6">
+      <div class="text-3xl mb-3">📓</div>
+      <h3 class="font-bold text-lg mb-2">IntentLog</h3>
+      <p class="text-neutral-400 text-sm mb-4">Forces agents to declare thesis + confidence + exit conditions BEFORE every trade. Auditable. Reviewable.</p>
+      <pre class="mono text-xs bg-neutral-950 border border-neutral-800 rounded p-3 text-neutral-300">intent = IntentEnvelope(
+    symbol="BTCUSDT",
+    side="buy",
+    size_pct=0.10,
+    thesis="RSI oversold…",
+    confidence=0.75,
+)
+log.record(intent)</pre>
+    </div>
+    <div class="card p-6">
+      <div class="text-3xl mb-3">🎯</div>
+      <h3 class="font-bold text-lg mb-2">ConfidenceCalibrator</h3>
+      <p class="text-neutral-400 text-sm mb-4">Tracks stated confidence vs actual outcomes. Brier score, calibration curves, recalibration verdict.</p>
+      <pre class="mono text-xs bg-neutral-950 border border-neutral-800 rounded p-3 text-neutral-300">cal = ConfidenceCalibrator()
+report = cal.report(records)
+# → Brier: 0.28
+# → "fair" verdict
+# → rescale 0.80x</pre>
+    </div>
+    <div class="card p-6">
+      <div class="text-3xl mb-3">⏪</div>
+      <h3 class="font-bold text-lg mb-2">BacktestValidator</h3>
+      <p class="text-neutral-400 text-sm mb-4">Walks backtests forward in time. Reports decay per fold. Flags overfit strategies before they bleed money.</p>
+      <pre class="mono text-xs bg-neutral-950 border border-neutral-800 rounded p-3 text-neutral-300">v = BacktestValidator()
+report = v.walk_forward(
+    candles, strategy_fn
+)
+# → decay: 83%
+# → flag: OVERFIT</pre>
+    </div>
+  </section>
+
+  <!-- Live audit demo -->
+  <section class="card p-8 mb-16">
+    <div class="flex items-baseline justify-between mb-6">
+      <h2 class="text-2xl font-bold">Live audit output</h2>
+      <div class="text-xs text-neutral-500 mono">evidence/sample_input.csv · seed=42</div>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div>
+        <div class="text-xs text-neutral-500 uppercase tracking-wider mb-2">Confidence Calibration</div>
+        <div class="space-y-1 text-sm font-mono">
+          <div class="flex justify-between"><span class="text-neutral-400">Trades analyzed</span><span>200</span></div>
+          <div class="flex justify-between"><span class="text-neutral-400">Actual win rate</span><span>57.5%</span></div>
+          <div class="flex justify-between"><span class="text-neutral-400">Mean stated confidence</span><span>71.5%</span></div>
+          <div class="flex justify-between"><span class="text-neutral-400">Calibration error</span><span class="text-amber-400">14.0%</span></div>
+          <div class="flex justify-between"><span class="text-neutral-400">Brier score</span><span class="text-amber-400">0.2792</span></div>
+          <div class="flex justify-between"><span class="text-neutral-400">Stat. significant</span><span class="text-amber-400">yes (p&lt;0.001)</span></div>
+          <div class="flex justify-between pt-2 border-t border-neutral-800"><span class="text-neutral-400">Verdict</span><span class="text-amber-400 font-bold">FAIR</span></div>
+        </div>
+        <div class="mt-4 p-3 bg-neutral-950 border border-neutral-800 rounded text-xs text-neutral-400">
+          → Rescale stated confidence by <span class="accent font-bold">0.80x</span> before sizing positions.
+        </div>
+      </div>
+      <div>
+        <div class="text-xs text-neutral-500 uppercase tracking-wider mb-2">Backtest Walk-Forward (5 folds)</div>
+        <div class="space-y-1 text-sm font-mono">
+          <div class="flex justify-between"><span class="text-neutral-400">Avg train Sharpe</span><span>−1.666</span></div>
+          <div class="flex justify-between"><span class="text-neutral-400">Avg test Sharpe</span><span>2.379</span></div>
+          <div class="flex justify-between"><span class="text-neutral-400">Forward decay</span><span class="text-red-400">83.4%</span></div>
+          <div class="flex justify-between"><span class="text-neutral-400">Stat. significant</span><span class="text-neutral-500">no</span></div>
+          <div class="flex justify-between pt-2 border-t border-neutral-800"><span class="text-neutral-400">Verdict</span><span class="text-red-400 font-bold">OVERFIT</span></div>
+        </div>
+        <div class="mt-4 p-3 bg-neutral-950 border border-red-900/50 rounded text-xs text-red-300">
+          🚨 Edge decays 83.4% out-of-sample — almost certainly overfit. Do NOT deploy live. Re-engineer the strategy.
+        </div>
+      </div>
+    </div>
+
+    <!-- Calibration curve chart -->
+    <div class="mt-8">
+      <div class="text-xs text-neutral-500 uppercase tracking-wider mb-3">Calibration curve (stated vs actual)</div>
+      <div class="grid grid-cols-5 gap-2">
+        <div class="bucket">
+          <div class="text-xs text-neutral-500 mb-1">50–60%</div>
+          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
+            <div class="bg-amber-500 w-1/2" style="height: 54%"></div>
+            <div class="bg-emerald-500 w-1/2" style="height: 72%"></div>
+          </div>
+          <div class="text-xs text-neutral-400 mt-1 mono">stated 54% / actual 72%</div>
+        </div>
+        <div class="bucket">
+          <div class="text-xs text-neutral-500 mb-1">60–70%</div>
+          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
+            <div class="bg-amber-500 w-1/2" style="height: 65%"></div>
+            <div class="bg-emerald-500 w-1/2" style="height: 39%"></div>
+          </div>
+          <div class="text-xs text-neutral-400 mt-1 mono">stated 65% / actual 39%</div>
+        </div>
+        <div class="bucket">
+          <div class="text-xs text-neutral-500 mb-1">70–80%</div>
+          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
+            <div class="bg-amber-500 w-1/2" style="height: 75%"></div>
+            <div class="bg-emerald-500 w-1/2" style="height: 57%"></div>
+          </div>
+          <div class="text-xs text-neutral-400 mt-1 mono">stated 75% / actual 57%</div>
+        </div>
+        <div class="bucket">
+          <div class="text-xs text-neutral-500 mb-1">80–90%</div>
+          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
+            <div class="bg-amber-500 w-1/2" style="height: 85%"></div>
+            <div class="bg-emerald-500 w-1/2" style="height: 63%"></div>
+          </div>
+          <div class="text-xs text-neutral-400 mt-1 mono">stated 85% / actual 63%</div>
+        </div>
+        <div class="bucket">
+          <div class="text-xs text-neutral-500 mb-1">90–100%</div>
+          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
+            <div class="bg-amber-500 w-1/2" style="height: 93%"></div>
+            <div class="bg-emerald-500 w-1/2" style="height: 65%"></div>
+          </div>
+          <div class="text-xs text-neutral-400 mt-1 mono">stated 93% / actual 65%</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-4 mt-3 text-xs text-neutral-500">
+        <div class="flex items-center gap-2"><div class="w-3 h-3 rounded bg-amber-500"></div>Stated confidence</div>
+        <div class="flex items-center gap-2"><div class="w-3 h-3 rounded bg-emerald-500"></div>Realized win rate</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Install -->
+  <section id="install" class="card p-8 mb-16">
+    <h2 class="text-2xl font-bold mb-4">Install</h2>
+    <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300 mb-6">pip install git+https://github.com/Meenah57/Calibra.git</pre>
+    <h3 class="text-lg font-bold mb-3">Use in 30 seconds</h3>
+    <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300 mb-6">from calibra import IntentLog, IntentEnvelope
+
+log = IntentLog()
+intent = IntentEnvelope(
+    symbol="BTCUSDT",
+    side="buy",
+    size_pct=0.10,
+    thesis="RSI oversold + funding negative",
+    confidence=0.75,
+)
+log.record(intent)</pre>
+    <h3 class="text-lg font-bold mb-3">Run the audit</h3>
+    <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300">$ calibra audit evidence/sample_input.csv</pre>
+  </section>
+
+  <!-- Reproduce -->
+  <section class="card p-8 mb-16">
+    <h2 class="text-2xl font-bold mb-4">Reproduce this audit</h2>
+    <p class="text-neutral-400 text-sm mb-4">All output is deterministic (seed=42). Judges can rerun and get byte-identical results.</p>
+    <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300">$ git clone https://github.com/Meenah57/Calibra.git
+$ cd Calibra
+$ python -m venv .venv && source .venv/bin/activate
+$ pip install -e .
+$ python scripts/generate_sample_data.py
+$ python scripts/demo.py</pre>
+    <p class="text-neutral-400 text-sm mt-4">Output: <span class="mono accent">evidence/audit_summary.txt</span></p>
+  </section>
+
+</main>
+
+<footer class="border-t border-neutral-800 mt-16">
+  <div class="max-w-6xl mx-auto px-6 py-8 flex items-center justify-between text-xs text-neutral-500">
+    <div>Calibra · MIT License · Built for Bitget AI Base Camp Hackathon S1</div>
+    <div class="mono">v0.1.0</div>
+  </div>
+</footer>
+
+</body>
+</html>

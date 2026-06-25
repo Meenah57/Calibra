@@ -1,0 +1,115 @@
+{
+  "n_trades": 200,
+  "n_wins": 115,
+  "n_losses": 85,
+  "brier_score": 0.2792,
+  "mean_stated_confidence": 0.7155,
+  "actual_win_rate": 0.575,
+  "overall_calibration_error": 0.1405,
+  "buckets": [
+    {
+      "confidence_range": [
+        0.0,
+        0.1
+      ],
+      "n_trades": 0,
+      "avg_stated_confidence": 0.0,
+      "actual_win_rate": 0.0,
+      "calibration_error": 0.0
+    },
+    {
+      "confidence_range": [
+        0.1,
+        0.2
+      ],
+      "n_trades": 0,
+      "avg_stated_confidence": 0.0,
+      "actual_win_rate": 0.0,
+      "calibration_error": 0.0
+    },
+    {
+      "confidence_range": [
+        0.2,
+        0.3
+      ],
+      "n_trades": 0,
+      "avg_stated_confidence": 0.0,
+      "actual_win_rate": 0.0,
+      "calibration_error": 0.0
+    },
+    {
+      "confidence_range": [
+        0.3,
+        0.4
+      ],
+      "n_trades": 0,
+      "avg_stated_confidence": 0.0,
+      "actual_win_rate": 0.0,
+      "calibration_error": 0.0
+    },
+    {
+      "confidence_range": [
+        0.4,
+        0.5
+      ],
+      "n_trades": 0,
+      "avg_stated_confidence": 0.0,
+      "actual_win_rate": 0.0,
+      "calibration_error": 0.0
+    },
+    {
+      "confidence_range": [
+        0.5,
+        0.6
+      ],
+      "n_trades": 43,
+      "avg_stated_confidence": 0.5437,
+      "actual_win_rate": 0.7209,
+      "calibration_error": 0.1772
+    },
+    {
+      "confidence_range": [
+        0.6,
+        0.7
+      ],
+      "n_trades": 49,
+      "avg_stated_confidence": 0.6467,
+      "actual_win_rate": 0.3878,
+      "calibration_error": 0.259
+    },
+    {
+      "confidence_range": [
+        0.7,
+        0.8
+      ],
+      "n_trades": 53,
+      "avg_stated_confidence": 0.7445,
+      "actual_win_rate": 0.566,
+      "calibration_error": 0.1785
+    },
+    {
+      "confidence_range": [
+        0.8,
+        0.9
+      ],
+      "n_trades": 32,
+      "avg_stated_confidence": 0.85,
+      "actual_win_rate": 0.625,
+      "calibration_error": 0.225
+    },
+    {
+      "confidence_range": [
+        0.9,
+        1.0
+      ],
+      "n_trades": 23,
+      "avg_stated_confidence": 0.9287,
+      "actual_win_rate": 0.6522,
+      "calibration_error": 0.2765
+    }
+  ],
+  "verdict": "fair",
+  "recommendation": "Agent's confidence is meaningfully off. Rescale stated confidence by 0.80x before sizing positions.",
+  "statistically_significant": true,
+  "p_value": 1.1e-05
+}

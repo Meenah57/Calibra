@@ -1,0 +1,26 @@
+======================================================================
+CALIBRA VERIFIABLE USAGE RECORD
+======================================================================
+
+Inputs (deterministic, seed=42):
+  - sample_input.csv: 200 trades with intentionally miscalibrated agent
+  - backtest_candles.csv: 1000 hourly candles for walk-forward validation
+
+Audit results:
+  IntentLog coverage:    100.0%
+  Calibration verdict:  FAIR
+  Calibration Brier:    0.2792
+  Calibration error:    14.0%
+  Statistically sig.:   True
+  Backtest verdict:     OVERFIT
+  Train Sharpe (avg):   -1.666
+  Test Sharpe (avg):    2.379
+  Forward decay:        83.4%
+  Edge stable:          False
+
+Reproduce with:
+  $ python scripts/generate_sample_data.py
+  $ python scripts/demo.py
+
+All outputs are deterministic (seed=42) and committed to evidence/.
+======================================================================

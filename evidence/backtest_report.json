@@ -1,0 +1,115 @@
+{
+  "strategy_name": "momentum_v1",
+  "n_candles": 1000,
+  "n_folds": 5,
+  "folds": [
+    {
+      "fold": 0,
+      "train_range": [
+        0,
+        140
+      ],
+      "test_range": [
+        140,
+        200
+      ],
+      "train_sharpe": -14.8484,
+      "test_sharpe": -3.5243,
+      "train_win_rate": 0.413,
+      "test_win_rate": 0.4746,
+      "train_max_dd": 0.2009,
+      "test_max_dd": 0.0879,
+      "train_n_trades": 138,
+      "test_n_trades": 59,
+      "decay_pct": 0.0
+    },
+    {
+      "fold": 1,
+      "train_range": [
+        200,
+        340
+      ],
+      "test_range": [
+        340,
+        400
+      ],
+      "train_sharpe": 13.8518,
+      "test_sharpe": 8.6042,
+      "train_win_rate": 0.5971,
+      "test_win_rate": 0.5424,
+      "train_max_dd": 0.0539,
+      "test_max_dd": 0.0311,
+      "train_n_trades": 139,
+      "test_n_trades": 59,
+      "decay_pct": 37.88
+    },
+    {
+      "fold": 2,
+      "train_range": [
+        400,
+        540
+      ],
+      "test_range": [
+        540,
+        600
+      ],
+      "train_sharpe": -0.0028,
+      "test_sharpe": 15.126,
+      "train_win_rate": 0.5108,
+      "test_win_rate": 0.5085,
+      "train_max_dd": 0.0985,
+      "test_max_dd": 0.0304,
+      "train_n_trades": 139,
+      "test_n_trades": 59,
+      "decay_pct": 0.0
+    },
+    {
+      "fold": 3,
+      "train_range": [
+        600,
+        740
+      ],
+      "test_range": [
+        740,
+        800
+      ],
+      "train_sharpe": -10.1602,
+      "test_sharpe": -0.4167,
+      "train_win_rate": 0.4748,
+      "test_win_rate": 0.4237,
+      "train_max_dd": 0.1713,
+      "test_max_dd": 0.0478,
+      "train_n_trades": 139,
+      "test_n_trades": 59,
+      "decay_pct": 0.0
+    },
+    {
+      "fold": 4,
+      "train_range": [
+        800,
+        940
+      ],
+      "test_range": [
+        940,
+        1000
+      ],
+      "train_sharpe": 2.8271,
+      "test_sharpe": -7.894,
+      "train_win_rate": 0.4748,
+      "test_win_rate": 0.4407,
+      "train_max_dd": 0.0722,
+      "test_max_dd": 0.0871,
+      "train_n_trades": 139,
+      "test_n_trades": 59,
+      "decay_pct": 379.23
+    }
+  ],
+  "avg_train_sharpe": -1.6665,
+  "avg_test_sharpe": 2.379,
+  "avg_decay_pct": 83.42,
+  "edge_stable": false,
+  "flag": "overfit",
+  "recommendation": "Edge decays 83.4% out-of-sample \u2014 almost certainly overfit. Do NOT deploy live. Re-engineer the strategy.",
+  "statistical_significance": false,
+  "p_value": 0.449116
+}

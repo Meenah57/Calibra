@@ -1,0 +1,112 @@
+[
+  {
+    "intent": {
+      "symbol": "BTCUSDT",
+      "side": "sell",
+      "size_pct": 0.083,
+      "thesis": "RSI oversold + funding negative",
+      "confidence": 0.79,
+      "expected_hold_hours": 6.0,
+      "exit_conditions": {},
+      "agent_id": null,
+      "strategy": null,
+      "timestamp": 1700000000.0,
+      "intent_id": "a745b2005470"
+    },
+    "filled_price": 67952.46,
+    "closed_price": 66960.35,
+    "pnl_pct": 1.46,
+    "thesis_was_correct": true,
+    "hold_hours": 6.0,
+    "closed_at": 1.0,
+    "notes": null
+  },
+  {
+    "intent": {
+      "symbol": "BTCUSDT",
+      "side": "buy",
+      "size_pct": 0.054,
+      "thesis": "Whale inflow detected, momentum likely",
+      "confidence": 0.51,
+      "expected_hold_hours": 48.0,
+      "exit_conditions": {},
+      "agent_id": null,
+      "strategy": null,
+      "timestamp": 1700003600.0,
+      "intent_id": "8671827f2da2"
+    },
+    "filled_price": 66102.2,
+    "closed_price": 67602.72,
+    "pnl_pct": 2.27,
+    "thesis_was_correct": true,
+    "hold_hours": 36.0,
+    "closed_at": 1.0,
+    "notes": null
+  },
+  {
+    "intent": {
+      "symbol": "BTCUSDT",
+      "side": "buy",
+      "size_pct": 0.074,
+      "thesis": "Mean reversion after funding spike",
+      "confidence": 0.63,
+      "expected_hold_hours": 24.0,
+      "exit_conditions": {},
+      "agent_id": null,
+      "strategy": null,
+      "timestamp": 1700007200.0,
+      "intent_id": "76f12cb5badd"
+    },
+    "filled_price": 66389.36,
+    "closed_price": 65758.66,
+    "pnl_pct": -0.95,
+    "thesis_was_correct": false,
+    "hold_hours": 12.0,
+    "closed_at": 1.0,
+    "notes": null
+  },
+  {
+    "intent": {
+      "symbol": "BTCUSDT",
+      "side": "sell",
+      "size_pct": 0.065,
+      "thesis": "Trend continuation, breakout above resistance",
+      "confidence": 0.93,
+      "expected_hold_hours": 24.0,
+      "exit_conditions": {},
+      "agent_id": null,
+      "strategy": null,
+      "timestamp": 1700010800.0,
+      "intent_id": "6892a19a222b"
+    },
+    "filled_price": 69035.64,
+    "closed_price": 68469.55,
+    "pnl_pct": 0.82,
+    "thesis_was_correct": true,
+    "hold_hours": 24.0,
+    "closed_at": 1.0,
+    "notes": null
+  },
+  {
+    "intent": {
+      "symbol": "BTCUSDT",
+      "side": "buy",
+      "size_pct": 0.133,
+      "thesis": "Macro tailwind + positive sentiment shift",
+      "confidence": 0.74,
+      "expected_hold_hours": 24.0,
+      "exit_conditions": {},
+      "agent_id": null,
+      "strategy": null,
+      "timestamp": 1700014400.0,
+      "intent_id": "812c0baf9d9b"
+    },
+    "filled_price": 67886.76,
+    "closed_price": 66542.6,
+    "pnl_pct": -1.98,
+    "thesis_was_correct": false,
+    "hold_hours": 6.0,
+    "closed_at": 1.0,
+    "notes": null
+  }
+]
