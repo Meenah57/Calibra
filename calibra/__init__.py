@@ -37,6 +37,8 @@ Run an audit anytime:
 from .intent_log import IntentEnvelope, IntentLog, TradeRecord
 from .confidence_calibrator import ConfidenceCalibrator, CalibrationReport
 from .backtest_validator import BacktestValidator, BacktestReport, WalkForwardFold
+from .regime import RegimeDetector, RegimeSnapshot, regime_breakdown
+from .bitget_adapter import BitgetPublicClient, quick_regime_snapshot
 
 __version__ = "0.1.0"
 
@@ -49,5 +51,10 @@ __all__ = [
     "BacktestValidator",
     "BacktestReport",
     "WalkForwardFold",
+    "RegimeDetector",
+    "RegimeSnapshot",
+    "regime_breakdown",
+    "BitgetPublicClient",
+    "quick_regime_snapshot",
     "__version__",
 ]

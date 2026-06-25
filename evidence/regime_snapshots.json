@@ -1,0 +1,92 @@
+[
+  {
+    "regime": "trending_up",
+    "confidence": 0.65,
+    "trend_pct": 10.874,
+    "volatility_annualized": 0.728,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1700302400.0
+  },
+  {
+    "regime": "trending_down",
+    "confidence": 0.65,
+    "trend_pct": -5.029,
+    "volatility_annualized": 0.731,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1700604800.0
+  },
+  {
+    "regime": "trending_down",
+    "confidence": 0.65,
+    "trend_pct": -9.69,
+    "volatility_annualized": 0.729,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1700907200.0
+  },
+  {
+    "regime": "trending_down",
+    "confidence": 0.65,
+    "trend_pct": -5.415,
+    "volatility_annualized": 0.746,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1701209600.0
+  },
+  {
+    "regime": "trending_down",
+    "confidence": 0.65,
+    "trend_pct": -5.441,
+    "volatility_annualized": 0.776,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1701512000.0
+  },
+  {
+    "regime": "neutral",
+    "confidence": 0.55,
+    "trend_pct": 4.169,
+    "volatility_annualized": 0.771,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1701814400.0
+  },
+  {
+    "regime": "neutral",
+    "confidence": 0.55,
+    "trend_pct": -1.787,
+    "volatility_annualized": 0.782,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1702116800.0
+  },
+  {
+    "regime": "trending_up",
+    "confidence": 0.65,
+    "trend_pct": 8.53,
+    "volatility_annualized": 0.752,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1702419200.0
+  },
+  {
+    "regime": "trending_up",
+    "confidence": 0.95,
+    "trend_pct": 25.45,
+    "volatility_annualized": 0.748,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1702721600.0
+  },
+  {
+    "regime": "trending_up",
+    "confidence": 0.65,
+    "trend_pct": 6.45,
+    "volatility_annualized": 0.697,
+    "n_candles": 168,
+    "window_hours": 168,
+    "computed_at": 1703024000.0
+  }
+]

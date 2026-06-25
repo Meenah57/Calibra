@@ -1,0 +1,16 @@
+{
+  "trending_up": {
+    "n_trades": 127,
+    "win_rate": 0.5590551181102362,
+    "mean_stated_confidence": 0.7323622047244098,
+    "brier_score": 0.2780023622047243,
+    "calibration_error": 0.1733070866141736
+  },
+  "trending_down": {
+    "n_trades": 73,
+    "win_rate": 0.6027397260273972,
+    "mean_stated_confidence": 0.6860273972602743,
+    "brier_score": 0.28115616438356167,
+    "calibration_error": 0.08328767123287706
+  }
+}

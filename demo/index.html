@@ -15,6 +15,7 @@
   pre { white-space: pre-wrap; word-break: break-word; }
   .bucket { transition: opacity .2s; }
   .bucket:hover { opacity: .85; }
+  details summary { cursor: pointer; }
 </style>
 </head>
 <body class="grid-bg min-h-screen">
@@ -39,9 +40,6 @@
 
   <!-- Hero -->
   <section class="text-center mb-16">
-    <div class="inline-block px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-mono mb-6">
-      Bitget AI Base Camp Hackathon · Track 2 · Trading Infra
-    </div>
     <h1 class="text-5xl md:text-6xl font-bold tracking-tight mb-6 leading-tight">
       Your AI trading agent<br>
       <span class="accent">is lying to itself.</span>
@@ -54,12 +52,22 @@
     </div>
   </section>
 
+  <!-- Install -->
+  <section id="install" class="card p-8 mb-16">
+    <h2 class="text-2xl font-bold mb-4">Install</h2>
+    <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300 mb-6">pip install git+https://github.com/Meenah57/Calibra.git</pre>
+    <p class="text-neutral-400 text-sm mb-2">Python 3.9+. Zero required runtime deps.</p>
+    <p class="text-neutral-400 text-sm">For the HTTP sidecar server:</p>
+    <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300 mt-2">pip install 'calibra[server]'
+calibra serve --port 8765</pre>
+  </section>
+
   <!-- Three modules -->
   <section class="grid md:grid-cols-3 gap-6 mb-16">
     <div class="card p-6">
       <div class="text-3xl mb-3">📓</div>
       <h3 class="font-bold text-lg mb-2">IntentLog</h3>
-      <p class="text-neutral-400 text-sm mb-4">Forces agents to declare thesis + confidence + exit conditions BEFORE every trade. Auditable. Reviewable.</p>
+      <p class="text-neutral-400 text-sm mb-4">Forces agents to declare thesis + confidence + exit conditions BEFORE every trade. Auditable. SQLite-backed.</p>
       <pre class="mono text-xs bg-neutral-950 border border-neutral-800 rounded p-3 text-neutral-300">intent = IntentEnvelope(
     symbol="BTCUSDT",
     side="buy",
@@ -82,13 +90,27 @@ report = cal.report(records)
     <div class="card p-6">
       <div class="text-3xl mb-3">⏪</div>
       <h3 class="font-bold text-lg mb-2">BacktestValidator</h3>
-      <p class="text-neutral-400 text-sm mb-4">Walks backtests forward in time. Reports decay per fold. Flags overfit strategies before they bleed money.</p>
+      <p class="text-neutral-400 text-sm mb-4">Walks backtests forward in time. Reports decay per fold. Flags overfit strategies.</p>
       <pre class="mono text-xs bg-neutral-950 border border-neutral-800 rounded p-3 text-neutral-300">v = BacktestValidator()
 report = v.walk_forward(
     candles, strategy_fn
 )
 # → decay: 83%
 # → flag: OVERFIT</pre>
+    </div>
+  </section>
+
+  <!-- Extra modules -->
+  <section class="grid md:grid-cols-2 gap-6 mb-16">
+    <div class="card p-6">
+      <div class="text-3xl mb-3">🌐</div>
+      <h3 class="font-bold text-lg mb-2">RegimeDetector</h3>
+      <p class="text-neutral-400 text-sm mb-4">Classifies current market regime from candles: trending_up / trending_down / chop / high_vol / squeeze. Combine with <code class="accent">regime_breakdown()</code> for regime-conditioned calibration.</p>
+    </div>
+    <div class="card p-6">
+      <div class="text-3xl mb-3">🔌</div>
+      <h3 class="font-bold text-lg mb-2">BitgetPublicClient + BitgetCalibra</h3>
+      <p class="text-neutral-400 text-sm mb-4">Public REST adapter (no auth) for candles/funding/ticker. One-call account audit with <code class="accent">BitgetCalibra(api_key, secret, passphrase)</code>.</p>
     </div>
   </section>
 
@@ -120,7 +142,6 @@ report = v.walk_forward(
           <div class="flex justify-between"><span class="text-neutral-400">Avg train Sharpe</span><span>−1.666</span></div>
           <div class="flex justify-between"><span class="text-neutral-400">Avg test Sharpe</span><span>2.379</span></div>
           <div class="flex justify-between"><span class="text-neutral-400">Forward decay</span><span class="text-red-400">83.4%</span></div>
-          <div class="flex justify-between"><span class="text-neutral-400">Stat. significant</span><span class="text-neutral-500">no</span></div>
           <div class="flex justify-between pt-2 border-t border-neutral-800"><span class="text-neutral-400">Verdict</span><span class="text-red-400 font-bold">OVERFIT</span></div>
         </div>
         <div class="mt-4 p-3 bg-neutral-950 border border-red-900/50 rounded text-xs text-red-300">
@@ -129,49 +150,27 @@ report = v.walk_forward(
       </div>
     </div>
 
-    <!-- Calibration curve chart -->
+    <!-- Regime breakdown -->
     <div class="mt-8">
-      <div class="text-xs text-neutral-500 uppercase tracking-wider mb-3">Calibration curve (stated vs actual)</div>
-      <div class="grid grid-cols-5 gap-2">
-        <div class="bucket">
-          <div class="text-xs text-neutral-500 mb-1">50–60%</div>
-          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
-            <div class="bg-amber-500 w-1/2" style="height: 54%"></div>
-            <div class="bg-emerald-500 w-1/2" style="height: 72%"></div>
+      <div class="text-xs text-neutral-500 uppercase tracking-wider mb-3">Regime-broken calibration (win rate by regime)</div>
+      <div class="space-y-2 text-sm font-mono">
+        <div class="flex items-center gap-3">
+          <div class="w-32 text-neutral-400">trending_up</div>
+          <div class="flex-1 h-5 bg-neutral-900 rounded overflow-hidden flex">
+            <div class="bg-amber-500/80" style="width: 73.2%"></div>
+            <div class="bg-emerald-500/80" style="width: 55.9%"></div>
           </div>
-          <div class="text-xs text-neutral-400 mt-1 mono">stated 54% / actual 72%</div>
+          <div class="w-32 text-right text-neutral-400 mono">stated 73% / actual 56%</div>
+          <div class="w-16 text-right text-neutral-500">n=127</div>
         </div>
-        <div class="bucket">
-          <div class="text-xs text-neutral-500 mb-1">60–70%</div>
-          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
-            <div class="bg-amber-500 w-1/2" style="height: 65%"></div>
-            <div class="bg-emerald-500 w-1/2" style="height: 39%"></div>
+        <div class="flex items-center gap-3">
+          <div class="w-32 text-neutral-400">trending_down</div>
+          <div class="flex-1 h-5 bg-neutral-900 rounded overflow-hidden flex">
+            <div class="bg-amber-500/80" style="width: 68.6%"></div>
+            <div class="bg-emerald-500/80" style="width: 60.3%"></div>
           </div>
-          <div class="text-xs text-neutral-400 mt-1 mono">stated 65% / actual 39%</div>
-        </div>
-        <div class="bucket">
-          <div class="text-xs text-neutral-500 mb-1">70–80%</div>
-          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
-            <div class="bg-amber-500 w-1/2" style="height: 75%"></div>
-            <div class="bg-emerald-500 w-1/2" style="height: 57%"></div>
-          </div>
-          <div class="text-xs text-neutral-400 mt-1 mono">stated 75% / actual 57%</div>
-        </div>
-        <div class="bucket">
-          <div class="text-xs text-neutral-500 mb-1">80–90%</div>
-          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
-            <div class="bg-amber-500 w-1/2" style="height: 85%"></div>
-            <div class="bg-emerald-500 w-1/2" style="height: 63%"></div>
-          </div>
-          <div class="text-xs text-neutral-400 mt-1 mono">stated 85% / actual 63%</div>
-        </div>
-        <div class="bucket">
-          <div class="text-xs text-neutral-500 mb-1">90–100%</div>
-          <div class="h-32 bg-neutral-900 rounded relative overflow-hidden flex items-end">
-            <div class="bg-amber-500 w-1/2" style="height: 93%"></div>
-            <div class="bg-emerald-500 w-1/2" style="height: 65%"></div>
-          </div>
-          <div class="text-xs text-neutral-400 mt-1 mono">stated 93% / actual 65%</div>
+          <div class="w-32 text-right text-neutral-400 mono">stated 69% / actual 60%</div>
+          <div class="w-16 text-right text-neutral-500">n=73</div>
         </div>
       </div>
       <div class="flex items-center gap-4 mt-3 text-xs text-neutral-500">
@@ -181,30 +180,10 @@ report = v.walk_forward(
     </div>
   </section>
 
-  <!-- Install -->
-  <section id="install" class="card p-8 mb-16">
-    <h2 class="text-2xl font-bold mb-4">Install</h2>
-    <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300 mb-6">pip install git+https://github.com/Meenah57/Calibra.git</pre>
-    <h3 class="text-lg font-bold mb-3">Use in 30 seconds</h3>
-    <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300 mb-6">from calibra import IntentLog, IntentEnvelope
-
-log = IntentLog()
-intent = IntentEnvelope(
-    symbol="BTCUSDT",
-    side="buy",
-    size_pct=0.10,
-    thesis="RSI oversold + funding negative",
-    confidence=0.75,
-)
-log.record(intent)</pre>
-    <h3 class="text-lg font-bold mb-3">Run the audit</h3>
-    <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300">$ calibra audit evidence/sample_input.csv</pre>
-  </section>
-
   <!-- Reproduce -->
   <section class="card p-8 mb-16">
     <h2 class="text-2xl font-bold mb-4">Reproduce this audit</h2>
-    <p class="text-neutral-400 text-sm mb-4">All output is deterministic (seed=42). Judges can rerun and get byte-identical results.</p>
+    <p class="text-neutral-400 text-sm mb-4">All output is deterministic (seed=42).</p>
     <pre class="mono text-sm bg-neutral-950 border border-neutral-800 rounded p-4 text-neutral-300">$ git clone https://github.com/Meenah57/Calibra.git
 $ cd Calibra
 $ python -m venv .venv && source .venv/bin/activate
@@ -218,7 +197,7 @@ $ python scripts/demo.py</pre>
 
 <footer class="border-t border-neutral-800 mt-16">
   <div class="max-w-6xl mx-auto px-6 py-8 flex items-center justify-between text-xs text-neutral-500">
-    <div>Calibra · MIT License · Built for Bitget AI Base Camp Hackathon S1</div>
+    <div>Calibra · MIT License</div>
     <div class="mono">v0.1.0</div>
   </div>
 </footer>

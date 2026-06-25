@@ -1,5 +1,5 @@
 ======================================================================
-CALIBRA VERIFIABLE USAGE RECORD
+CALIBRA DEMO RUN
 ======================================================================
 
 Inputs (deterministic, seed=42):
@@ -17,6 +17,12 @@ Audit results:
   Test Sharpe (avg):    2.379
   Forward decay:        83.4%
   Edge stable:          False
+
+Regime distribution:    {'trending_up': 4, 'trending_down': 4, 'neutral': 2}
+
+Regime-broken calibration:
+  trending_up        n=127  win_rate=55.9%  stated=73.2%  brier=0.278
+  trending_down      n= 73  win_rate=60.3%  stated=68.6%  brier=0.281
 
 Reproduce with:
   $ python scripts/generate_sample_data.py

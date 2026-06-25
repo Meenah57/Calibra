@@ -160,10 +160,39 @@ class ConfidenceCalibrator:
         # Two-tailed
         return 2 * (1 - _normal_cdf(abs(z)))
 
+    @staticmethod
+    def _regime_pvalue(n: int, k: int, p: float) -> Optional[float]:
+        """Same binomial test but caller controls the null hypothesis p."""
+        return ConfidenceCalibrator._binomial_pvalue(n, k, p)
+
     def fit(self, records: List[TradeRecord]) -> None:
         """Load closed trade records. Stash in memory for fast scoring."""
         self._records = [r for r in records if r.is_closed and r.realized_outcome is not None]
         return None
+
+    def report_by_regime(
+        self,
+        records: List[TradeRecord],
+        regime_for_timestamp: callable,
+    ) -> Dict[str, CalibrationReport]:
+        """Compute a separate CalibrationReport per market regime.
+
+        Args:
+            records: trade records to audit
+            regime_for_timestamp: callable(ts: float) -> str (regime name)
+
+        Returns: dict mapping regime name → CalibrationReport
+        """
+        by_regime: Dict[str, List[TradeRecord]] = {}
+        for r in records:
+            if not r.is_closed or r.realized_outcome is None:
+                continue
+            regime = regime_for_timestamp(r.intent.timestamp)
+            by_regime.setdefault(regime, []).append(r)
+        out: Dict[str, CalibrationReport] = {}
+        for regime, rs in by_regime.items():
+            out[regime] = self.report(rs)
+        return out
 
     def report(self, records: Optional[List[TradeRecord]] = None) -> CalibrationReport:
         """Compute the full calibration report."""
